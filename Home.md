@@ -3,3 +3,4 @@
 ### [🎨 Ontwerp](https://github.com/Yasser-Slaymen/choices-choices-the-tech-stack/wiki/%F0%9F%8E%A8-Ontwerp)
 ### [🏗️Bouwen](https://github.com/Yasser-Slaymen/choices-choices-the-tech-stack/wiki/%F0%9F%8F%97Bouwen)
 ### [♋  Testen](https://github.com/Yasser-Slaymen/choices-choices-the-tech-stack/wiki/%E2%98%B8%EF%B8%8FTesten)
+### [🦎 Integreren](https://github.com/Yasser-Slaymen/choices-choices-the-tech-stack/wiki/%F0%9F%A6%8E-integreren)
