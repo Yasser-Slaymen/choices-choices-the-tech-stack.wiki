@@ -1,1 +1,1 @@
-### ontwerp
+Hier heb ik niet echt ontwerp gemaakt, omdat ik in deze opdracht hetzelfde project van vorige opdracht met ander framework moet bouwen. Dus  heb ik ontwerpfase overslaan.ik gebruik dezelfde ontwerp
