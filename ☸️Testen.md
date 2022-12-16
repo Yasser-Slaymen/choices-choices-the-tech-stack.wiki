@@ -3,3 +3,4 @@ Na de bouwfase, ben ik verder gegaan naar de testfase. Tijdens de testfase heb i
 ## Lighthouse
 * ### Performance
 * ### Accissbility
+* ![test](https://github.com/Yasser-Slaymen/choices-choices-the-tech-stack/blob/main/public/Screenshot%20(82).png)
