@@ -1,4 +1,4 @@
-Na de ontwerpfase,b en ik verdergegaan naar de bouwfase. Tijdens dit project ben ik bezig geweest met Sveltekit en Prismic.
+Na de ontwerpfase,b en ik verdergegaan naar de bouwfase. Tijdens dit project ben ik bezig geweest met React en Prismic.
 
 ## React
 React is een op JavaScript gebaseerde UI-ontwikkelingsbibliotheek. Facebook en een open-source ontwikkelaarscommunity runnen het. Hoewel React eerder een bibliotheek dan een taal is, wordt het veel gebruikt bij webontwikkeling. De bibliotheek verscheen voor het eerst in mei 2013 en is nu een van de meest gebruikte frontend-bibliotheken voor webontwikkeling.
