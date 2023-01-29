@@ -1,1 +1,1 @@
-Hier heb ik niet echt ontwerp gemaakt, omdat ik in deze opdracht hetzelfde project van vorige opdracht met ander framework moet bouwen. Dus  heb ik ontwerpfase overslaan.ik gebruik dezelfde ontwerp
+Hier heb ik niet echt ontwerp gemaakt, omdat ik in deze opdracht hetzelfde project van vorige opdracht met ander framework moet bouwen. Dus  heb ik ontwerpfase overslaan.ik gebruik dezelfde ontwerp[Kijk hier de Ontwerp](https://github.com/Yasser-Slaymen/lose-your-head-the-client-case/wiki/%F0%9F%8E%A8-Ontwerp)
